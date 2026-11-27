@@ -1,12 +1,12 @@
 {
-  "version": "0.3.5",
-  "versionCode": 119,
-  "commit": "24ff341afa12580fc3a30c22a8d92afd44144343",
-  "sha256": "a0fc964894ac58d56f72e8bf0e5607116a1eb041387b35b38aa1b80d9dd0d54d",
-  "sizeBytes": 65175299,
+  "version": "0.3.6",
+  "versionCode": 123,
+  "commit": "a5d157be1c3f78f0b3fa0227dd4912f3b4ab4da9",
+  "sha256": "fc0e6857be70054a271a9f7721590c864bce9cfee5452657b5b152962ca16389",
+  "sizeBytes": 65175295,
   "sizeMb": "62.16",
   "minAndroid": "7.0",
   "downloadUrl": "https://github.com/AbidHasanPiash/green-releases/releases/latest/download/Green-Gateway.apk",
-  "changelog": "• No more duplicate orders: if the connection drops while you create an order and you tap Create again, you get the same order back\n• Smoother, faster lists: orders and products scroll with less work, and product pictures are cached on the phone\n• If a screen fails it now shows a retry screen instead of closing the app\n• Phone numbers are matched however they are typed (017…, +88017…, 88017…), so a returning customer is found instead of added twice\n• Returned orders now have their own status (and filter), separate from cancelled ones\n• Confirm a returned parcel from the order screen: put it back in stock, or mark it damaged",
-  "releasedAt": "2026-11-11T19:01:10Z"
+  "changelog": "• SMS gateway: the phone now only texts Bangladeshi mobile numbers (017…, +88017…, 88017…) and refuses anything else\n• SMS gateway: hard limits on the phone itself — never more than 30 SMS parts a minute, 300 an hour or 1,000 a day, whatever the server asks\n• SMS gateway: very long messages (over 30 SMS parts) are refused instead of being sent\n• Works with this week's server update: safer online payments, team permissions and sign-in sessions",
+  "releasedAt": "2026-11-27T08:27:43Z"
 }
